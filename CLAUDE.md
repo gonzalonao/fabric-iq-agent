@@ -3,8 +3,8 @@
 ## Project
 
 Fabric IQ ontology + Local MCP + LangGraph agent with eval (P5). Plan:
-`wiki/learning/fabric/fabric-p5-iq-mcp-agent.md` in the workspace wiki (master:
-`fabric-portfolio-plan.md`).
+`docs/fabric-p5-iq-mcp-agent.md` (master: `fabric-portfolio-plan.md` in the
+workspace wiki).
 
 ## Branching — develop-flow
 
